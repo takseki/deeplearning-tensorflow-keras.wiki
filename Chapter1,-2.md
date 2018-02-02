@@ -16,9 +16,6 @@
 
 ## 2.3 Pythonの基本
 * ブール型は数値型のサブタイプ (True : 1, False : 0)
-> 以下のようなBool計算が後で出てくる。  
-> 1 + True  
-> True * False
 
 ## 2.4 NumPy
 * ドット積
