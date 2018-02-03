@@ -15,6 +15,7 @@
 * Mac, Linux : pyenv経由でのAnacondaインストールが推奨されている
 
 ## 2.3 Pythonの基本
+* 演算子//（商の整数部）
 * ブール型は数値型のサブタイプ (True : 1, False : 0)
 
 ## 2.4 NumPy
