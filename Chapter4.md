@@ -5,7 +5,8 @@
 
 ## 4.5
 ### 正規化
-X = X - X.mean(axis=1).reshape(len(X), 1)
+`X = X - X.mean(axis=1).reshape(len(X), 1)`
+axis=1で良いのか?
 
 ### モメンタム
 勾配降下法は等速運動で、モメンタムは加速度項をいれたもの。
