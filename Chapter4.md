@@ -24,7 +24,10 @@ axis=1で良いのか?
 
 0<γ<1で、通常γ=0.9などと置く。
 
+tf.train.MomentumOptimizer の引数でη, γを与える。
+
 #### Nesterovモメンタム
+tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ。
 
 #### Adagrad
 
