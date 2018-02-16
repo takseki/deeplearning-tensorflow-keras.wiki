@@ -35,9 +35,14 @@ axis=1で良いのか?
 tf.train.MomentumOptimizer の引数でη, γを与える。
 
 #### Nesterovモメンタム
+勾配を1つ先の時点（の予測値）のものにする。
+
 tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ。
 
 #### Adagrad
+学習率を変化させる。
+
+成分ごとにも変える
 
 #### Adadelta
 
