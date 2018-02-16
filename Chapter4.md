@@ -45,6 +45,7 @@ tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ�
 成分ごとにも変える
 
 #### Adadelta
+単純な二乗和をやめて指数平滑和にする
 
 #### RMSprop
 
