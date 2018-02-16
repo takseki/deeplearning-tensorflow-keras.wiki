@@ -49,7 +49,7 @@ tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ�
 
 * 勾配法にせよモメンタムにせよ単位がおかしい。
 
-Newton法にあるヘッセ行列 の逆 H^-1 に相当するのが
+Newton法にあるヘッセ行列 の逆 H^-1 に相当するのが `RMS[Δθ]/RMS[g]`
 https://arxiv.org/pdf/1212.5701.pdf
 
 #### RMSprop
