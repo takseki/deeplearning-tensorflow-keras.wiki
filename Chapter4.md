@@ -45,7 +45,12 @@ tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ�
 成分ごとにも変える
 
 #### Adadelta
-単純な二乗和をやめて指数平滑和にする
+* 単純な二乗和をやめて指数平滑和にする。
+
+* 勾配法にせよモメンタムにせよ単位がおかしい。
+
+Newton法にあるヘッセ行列 の逆 H^-1 に相当するのが
+https://arxiv.org/pdf/1212.5701.pdf
 
 #### RMSprop
 
