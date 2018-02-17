@@ -42,6 +42,8 @@ tf.train.MomentumOptimizer の引数でη, γを与える。
 #### Nesterovモメンタム
 勾配を1つ先の時点（の予測値）のものにする。
 
+4.52,4.54の符号は逆？
+
 tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ。
 
 #### Adagrad
