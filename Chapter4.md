@@ -64,6 +64,8 @@ tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ�
 Newton法にあるヘッセ行列 の逆 H^-1 に相当するのが `RMS[Δθ]/RMS[g]`
 https://arxiv.org/pdf/1212.5701.pdf
 
+本文の4.63から4.66の説明は謎
+
 #### RMSprop
 単にAdadeltaの最初のアイデアのみ採用してρ=0.9にしたもの
 
