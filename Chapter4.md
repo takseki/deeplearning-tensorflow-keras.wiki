@@ -44,6 +44,8 @@ tf.train.MomentumOptimizer の引数でη, γを与える。
 
 4.52,4.54の符号は逆？
 
+実際に計算するときはどうするのか？fowardするときの重みを1つ先の予測値に置き換える？
+
 tf.train.MomentumOptimizer のオプション use_nesterov=True とするだけ。
 
 #### Adagrad
