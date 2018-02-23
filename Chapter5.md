@@ -41,3 +41,7 @@ target は (176) のリスト。reshape は np.array に変換後、(176, 1) に
 
 contrib.rnn.BasicRNNCell に隠れ層の定義が隠ぺいされているっぽい。
 なので、重みWやそれを使って計算する式も出てこない。
+
+outputs に過去の隠れ層の出力を保存している意味がよく分からない。
+stateとは違うのか。
+
