@@ -12,5 +12,5 @@
 
 `∂E/∂p(t-1) = ( ∂p(t)/∂p(t-1) )^T ∂E/∂p(t)`  
 `= [ ∂p(t)/∂h(t-1) ∂h(t-1)/∂p(t-1) ]^T e_h`  
-`= [ W ⦿ diag(f'(p(t-1))) ]^T e_h`
+`= [ W ⦿ diag(f'(p(t-1))) ]^T e_h`  
 `= diag(f'(p(t-1))) ⦿ W^T e_h`
