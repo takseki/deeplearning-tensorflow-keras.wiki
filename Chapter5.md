@@ -39,3 +39,5 @@ data は (176, 25) のリスト。
 reshapeは単に data を np.array に変換後、3つ目の次元（入力次元）を追加しているだけ。  
 target は (176) のリスト。reshape は np.array に変換後、(176, 1) に直している。
 
+contrib.rnn.BasicRNNCell に隠れ層の定義が隠ぺいされているっぽい。
+なので、重みWやそれを使って計算する式も出てこない。
