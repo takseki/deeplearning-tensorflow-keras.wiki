@@ -62,7 +62,7 @@ stateとは違うのか。
 さらに、この間違いをベースにp.241でe_zを求めるために必要な項を議論しているが、これ必要なのか？
 
 注釈15については、
-https://qiita.com/t_Signull/items/21b82be280b46f467d1b
+https://qiita.com/t_Signull/items/21b82be280b46f467d1b  
 e_cに自身の未来の値からの誤差伝播項が入る。
 
 上記サイトによると、e_cにはさらに覗き穴結合の項が3つ入ってる。
