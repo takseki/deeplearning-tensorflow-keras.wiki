@@ -73,6 +73,11 @@ e_cに自身の未来の値からの誤差伝播項が入る。
 http://lkzf.info/mkfn/ にもe_cが載っていて、上記サイトと同様になっている。
 また、順伝播の覗き穴結合が要素積になっているのも同じ。
 
+TensorflowのAPI docが参照している
+https://static.googleusercontent.com/media/research.google.com/ja//pubs/archive/43905.pdf
+には、覗き穴結合の行列は対角であると書いてある。
+> Wic, Wf c, Woc are diagonal weight matrices for peephole connections, 
+
 時刻(t)だけ考えても、e_cに出力ゲートの項が入らないのは説明できないと思う。  
 h=o⦿g(c)  
 なので  
