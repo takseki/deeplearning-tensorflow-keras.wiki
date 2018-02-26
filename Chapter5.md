@@ -44,6 +44,12 @@ e_h(t-1) = diag(f'(p(t-1))) ⦿ V^T e_o(t-1) + diag(f'(p(t-1))) ⦿ W^T e_h(t)
 つまり、同じ時刻の出力からの伝播と未来の隠れ層からの伝播の和。
 誤差関数がtについて和を取ったものなので、確かにy(t-1)の誤差分も考慮しないといけない気がする。
 
+http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/  
+ここの実装をみると、
+y(t) について誤差逆伝播(BPTT) → 重み更新（加算）  
+y(t-1) について誤差逆伝播(BPTT) → 重み更新（加算）  
+というのを繰り返している。
+
 ### 5.1.4 実装
 data は (176, 25) のリスト。  
 reshapeは単に data を np.array に変換後、3つ目の次元（入力次元）を追加しているだけ。  
