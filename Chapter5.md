@@ -61,6 +61,13 @@ Wxみたいな各要素を混ぜた計算しているんだから、この本の
 →Wxみたいな行列演算はすべて外に出したものがLSTMブロック。こうすると1入力1出力で活性化関数を置き換えたようにみなせる。切り分けの境界は、入力ゲート、出力ゲート、忘却ゲートなどになる。
 
 そうなんだったら、誤差逆伝播の計算は要素単位でやれば良いのでは？
+唯一ブロック内で出てくる行列Vは実は対角らしい。
+これで、ブロック内が要素単位で計算できる。
+
+TensorflowのAPI docが参照している
+https://static.googleusercontent.com/media/research.google.com/ja//pubs/archive/43905.pdf
+には、覗き穴結合の行列は対角であると書いてある。
+> Wic, Wf c, Woc are diagonal weight matrices for peephole connections, 
 
 ### 5.2.5 モデル化
 5.61は正誤表にある通り
@@ -82,10 +89,6 @@ e_cに自身の未来の値からの誤差伝播項が入る。
 http://lkzf.info/mkfn/ にもe_cが載っていて、上記サイトと同様になっている。
 また、順伝播の覗き穴結合が要素積になっているのも同じ。
 
-TensorflowのAPI docが参照している
-https://static.googleusercontent.com/media/research.google.com/ja//pubs/archive/43905.pdf
-には、覗き穴結合の行列は対角であると書いてある。
-> Wic, Wf c, Woc are diagonal weight matrices for peephole connections, 
 
 時刻(t)だけ考えても、e_cに出力ゲートの項が入らないのは説明できないと思う。  
 h=o⦿g(c)  
