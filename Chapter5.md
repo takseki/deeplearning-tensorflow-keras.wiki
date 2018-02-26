@@ -83,7 +83,8 @@ y(t=1)からy(t=25)を計算している。
 loss関数を見ると、y(t=25)とt（1サンプル）を比較している。
 あくまで1サンプルの比較。
 これをミニバッチ単位で平均してる。
-元々、誤差関数を時刻につての和で定義してたのに、これだとミニバッチにしかそれが残ってない。
+元々、誤差関数を時刻についての和で定義してたのに、これだとミニバッチにしかそれが残ってない。
+SGDだからってこと？
 
 http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/  
 これを見るとxとtは同じ長さで、xを1つシフトしたものがt。
