@@ -82,6 +82,10 @@ loss関数を見ると、y(t=25)とt（1サンプル）を比較している。
 あくまで1サンプルの比較。
 これをミニバッチ単位で平均してる。
 
+http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/  
+これを見るとxとtは同じ長さで、xを1つシフトしたものがt。
+これなら各時刻tの誤差計算もできる。
+
 
 ## 5.2 LTSM
 「隠れ層にLSTMのブロックが並んでいる、ブロック1個はベクトルの要素」と書いてあるが本当にそうなのだろうか・・
