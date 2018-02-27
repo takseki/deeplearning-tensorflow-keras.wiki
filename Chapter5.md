@@ -58,6 +58,10 @@ y(t-1) について誤差逆伝播(BPTT) → 重み更新（加算）
 W(t)という表記がなんなのか分からない。
 
 ### 5.1.4 実装
+variable_scope の使い方がよく分からない。
+> with tf.variable_scope('RNN'):
+>   tf.get_variable_scope().reuse_variables()
+
 data は (176, 25) のリスト。  
 reshapeは単に data を np.array に変換後、3つ目の次元（入力次元）を追加しているだけ。  
 target は (176) のリスト。reshape は np.array に変換後、(176, 1) に直している。
