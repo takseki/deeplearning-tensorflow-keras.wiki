@@ -24,4 +24,4 @@ h(T) = [h_f(T) h_b(T)]^T
 
 ## 6.2 Encoder-Decoder
 
-* Encoder-Decoder の説明 https://www.tensorflow.org/tutorials/seq2seq
+* Encoder-Decoder による機械翻訳サンプルの説明 https://www.tensorflow.org/tutorials/seq2seq
