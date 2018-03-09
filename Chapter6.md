@@ -22,6 +22,6 @@ h(T) = [h_f(T) h_b(T)]^T
 
 この本は画像の分類に最後の時刻の値だけ使っていて、本当に意味があるのか謎。
 
-## 6.1 Encoder-Decoder
+## 6.2 Encoder-Decoder
 
 * Encoder-Decoder の説明 https://www.tensorflow.org/tutorials/seq2seq
