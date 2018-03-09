@@ -1,4 +1,4 @@
-## Bidirectional RNN
+## 6.1 Bidirectional RNN
 
 * static_bidirectional_rnn の説明 https://www.tensorflow.org/api_docs/python/tf/nn/static_bidirectional_rnn
 * static_bidirectional_rnn の実装 https://github.com/tensorflow/tensorflow/blob/r1.6/tensorflow/python/ops/rnn.py
